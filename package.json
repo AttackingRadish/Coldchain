@@ -1,0 +1,17 @@
+{
+  "name": "coldchain",
+  "version": "1.0.0",
+  "description": "冷链管理系统",
+  "main": "main.js",
+  "scripts": {
+    "dev:mp-weixin": "echo '请在HBuilderX中运行项目'",
+    "build:mp-weixin": "echo '请在HBuilderX中构建项目'"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "^2.0.0",
+    "@dcloudio/uni-mp-weixin": "^2.0.0"
+  },
+  "devDependencies": {},
+  "author": "",
+  "license": "ISC"
+}

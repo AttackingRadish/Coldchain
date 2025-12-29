@@ -1,0 +1,41 @@
+{
+  "passwordSecret": "coldchain-password-secret-2025",
+  "tokenSecret": "coldchain-token-secret-2025",
+  "tokenExpiresIn": 7200,
+  "tokenExpiresThreshold": 600,
+  "passwordErrorLimit": 6,
+  "passwordErrorRetryTime": 3600,
+  "autoSetDcloudAppId": false,
+  "bindTokenToDevice": false,
+  "app": {
+    "tokenExpiresIn": 2592000,
+    "oauth": {
+      "weixin": {
+        "appid": "wx2209559f83a84929",
+        "appsecret": "your-weixin-appsecret"
+      }
+    }
+  },
+  "mp-weixin": {
+    "oauth": {
+      "weixin": {
+        "appid": "wx2209559f83a84929",
+        "appsecret": "your-weixin-appsecret"
+      }
+    }
+  },
+  "service": {
+    "sms": {
+      "codeExpiresIn": 300
+    }
+  },
+  "dataCollection": "uni-id-users",
+  "userInviteCode": false,
+  "forceInviteCode": false,
+  "app-plus": {
+    "tokenExpiresIn": 2592000
+  },
+  "h5": {
+    "tokenExpiresIn": 7200
+  }
+}
